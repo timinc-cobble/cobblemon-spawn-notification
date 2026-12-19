@@ -9,7 +9,7 @@ version = "${modCobblemonVersion}-neoforge-${modMyVersion}"
 displayName = "${modName}"
 authors = "${modAuthor}"
 description = "${modDescription}"
-logoFile="${modId}_small.png"
+logoFile="icon.png"
 displayUrl="${modDiscord}"
 modUrl="${modSource}"
 

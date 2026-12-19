@@ -4,6 +4,7 @@
   "version": "${modCobblemonVersion}-fabric-${modMyVersion}",
   "name": "${modName}",
   "description": "${modDescription}",
+  "icon": "icon.png",
   "authors": [
     "${modAuthor}"
   ],
@@ -28,6 +29,5 @@
     "homepage": "${modDiscord}",
     "issues": "${modIssues}",
     "sources": "${modSource}"
-  },
-  "icon": "${modId}_small.png"
+  }
 }
